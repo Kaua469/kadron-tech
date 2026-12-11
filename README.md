@@ -1,36 +1,59 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kadron Tech | Site institucional
 
-## Getting Started
+> Soluções tecnológicas, desenvolvimento web e automação.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16-111111?logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
+![Kadron](https://img.shields.io/badge/Kadron-Tech-C80313)
+
+## Sobre
+
+Repositório do site institucional da Kadron Tech. Centraliza a presença digital da empresa, seus componentes visuais e recursos de mídia.
+
+## Tecnologias
+
+Next.js 16, React 19, TypeScript, Tailwind CSS 4 e ESLint.
+
+## Estrutura
+
+| Caminho | Finalidade |
+| --- | --- |
+| `src/app/` | Rotas e páginas |
+| `src/components/` | Componentes reutilizáveis |
+| `public/` | Recursos estáticos públicos |
+| `imagens/` e `videoss/` | Acervo de mídia existente |
+
+Os diretórios originais foram preservados para evitar quebra de referências.
+
+## Desenvolvimento local
+
+Com Node.js compatível com Next.js 16 (20.9+), execute:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Valide o build antes de publicar. Não use dados ou segredos de produção em ambientes de revisão.
 
-## Learn More
+## Fluxo de desenvolvimento
 
-To learn more about Next.js, take a look at the following resources:
+- `main`: versão estável; não envie alterações diretamente sem revisão.
+- `review/*` ou `feature/*`: desenvolvimento e revisão isolados.
+- Antes de integrar, confira o diff, valide o ambiente de testes e a configuração de publicação.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Segurança
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Não versione credenciais, arquivos de ambiente reais ou dados de clientes. Consulte [SECURITY.md](SECURITY.md) para orientações de manutenção.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Kadron Tech · Soluções Tecnológicas**
