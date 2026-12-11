@@ -1,4 +1,5 @@
 // Cloudflare: publica apenas a exportação estática da branch de teste.
+// Validação da publicação na conta que administra o domínio oficial.
 {
   "name": "kadron-tech",
   "compatibility_date": "2025-04-01",
