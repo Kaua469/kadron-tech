@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Segredos e arquivos locais
+*.key
+*.p12
+*.pfx
+*.jks
+.env
+.env.*
+!.env.example
